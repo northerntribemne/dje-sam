@@ -11,9 +11,33 @@ Sav tekst je na crnogorskom.
 ## Šta prikazuje
 
 ### 1 · Gdje sam
-Ime mjesta preko cijelog ekrana, sa opštinom, smjerom i udaljenošću. Ispod su nadmorska visina mjesta i visina auta.
+Ime mjesta preko cijelog ekrana, sa opštinom. Ispod imena su nadmorska visina mjesta i visina na kojoj je auto,
+a pri dnu sitnim slovima mjesta kroz koja si prošao.
 
 ![Gdje sam](slike/1-gdje-sam.png)
+
+**Red iznad imena** govori gdje je mjesto u odnosu na auto. Mijenja se uživo dok voziš. Na slici piše
+`↑ 344° · 357 m · +84 m`:
+
+| Podatak | Šta znači | Na slici |
+|---|---|---|
+| **Strelica i stepeni** | Azimut: pravac od auta do mjesta, u odnosu na smjer vožnje. 0° je pravo ispred, 90° desno, 180° iza, 270° lijevo. | 344°: ispred, malo ulijevo |
+| **Udaljenost** | Koliko je mjesto daleko, vazdušnom linijom. | 357 m |
+| **Razlika visine** | Koliko je mjesto iznad (+) ili ispod (−) auta. | +84 m: mjesto je 84 m iznad auta |
+
+Tako jednim pogledom vidiš u kom je smjeru mjesto, koliko je daleko i da li je iznad ili ispod tebe. To je korisno
+kad se mjesto ne vidi sa puta, na primjer kad je iza brda, u šumi, po mraku ili u magli. Kad si na manje od
+120 m od tačke mjesta, umjesto stepeni i udaljenosti piše „u centru".
+
+**Prikaz podešavaš po svojoj mjeri** i opcije možeš da kombinuješ:
+
+- **Izgled:** 7 kombinacija boja, 4 veličine slova i noćni prikaz
+- **Koja mjesta prikazuje:** gradovi, varošice, sela, zaseoci, predgrađa, kvartovi, izolovane kuće (katuni) i farme
+- **Koje mjesto bira kad ih ima više:** veće ili najbliže autu
+- **Koliko unaprijed hvata mjesto:** od 100 m do 10 km, a za zaseoke posebno 300, 500 ili 800 m
+- **Razlika visine:** preskače mjesta koja su previše iznad ili ispod auta, od 20 do 500 m ili bez ograničenja
+- **Prethodna mjesta:** zadnjih 3, 5, 8 ili 10, ili nijedno
+- **Dodatno:** značajni objekti u blizini (ski-centri, manastiri, prevoji) ispod imena mjesta i trenutna brzina pored sata
 
 ### 2 · Šta je ispred
 Sljedeća mjesta u smjeru vožnje i koliko ima do mraka. Kad učitaš GPX rutu, prikazuje mjesta duž nje,
