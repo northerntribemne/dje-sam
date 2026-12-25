@@ -4,6 +4,10 @@ Android aplikacija za **auto-jedinicu**: velikim slovima prikazuje u kom si mjes
 i gdje je sljedeća pumpa. Naselja i pumpe su ugrađeni u program, pa rade **bez interneta**.
 Sav tekst je na crnogorskom.
 
+> **Ovo nije navigacioni softver, već samo GIS informator tokom puta.** Ne računa rutu i ne daje uputstva za
+> skretanje. Prikazuje podatke o mjestima, visinama i pumpama oko tebe, a GPX rutu koju sam učitaš samo iscrtava
+> na mapi i pokazuje dokle si stigao.
+
 ### [⬇ Preuzmi najnoviju verziju (APK)](https://github.com/northerntribemne/dje-sam/releases/latest)
 
 ![Mapa sa učitanom rutom](slike/6-mapa.png)
@@ -121,4 +125,5 @@ Izvorni kod aplikacije nije objavljen.
 
 **English:** Đe Sam ("Where am I") is a free Android app for car head units. It shows the current place in large
 letters, what is ahead, and upcoming fuel stations, using a built-in offline database for 15 European countries.
-It also follows and records GPX routes. The interface is in Montenegrin.
+It also displays and records GPX routes.
+It is not navigation software, only a GIS information display for the road: no route calculation and no turn-by-turn directions. The interface is in Montenegrin.
