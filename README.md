@@ -1,4 +1,4 @@
-# Đe Sam — v1.9.1
+# Đe Sam — v1.9.2
 
 Android aplikacija za **auto-jedinicu**: velikim slovima prikazuje u kom si mjestu, šta je ispred tebe
 i gdje je sljedeća pumpa. Naselja i pumpe su ugrađeni u program, pa rade **bez interneta**.
@@ -33,10 +33,15 @@ Tako jednim pogledom vidiš u kom je smjeru mjesto, koliko je daleko i da li je 
 kad se mjesto ne vidi sa puta, na primjer kad je iza brda, u šumi, po mraku ili u magli. Kad si na manje od
 120 m od tačke mjesta, umjesto stepeni i udaljenosti piše „u centru".
 
+**U gradu radi automatski.** Piše ime grada, a kvart ili naselje tek kad si stvarno u njemu, sa imenom grada iznad.
+Kad nije sigurno u kom si kvartu, ostaje ime grada. Za ovo ne treba ništa podešavati.
+
+![Naselje u gradu](slike/1-u-gradu.png)
+
 **Prikaz podešavaš po svojoj mjeri** i opcije možeš da kombinuješ:
 
 - **Izgled:** 7 kombinacija boja, 4 veličine slova i noćni prikaz
-- **Koja mjesta prikazuje:** gradovi, varošice, sela, zaseoci, predgrađa, kvartovi, izolovane kuće (katuni) i farme
+- **Koja mjesta prikazuje van grada:** gradovi, varošice, sela, zaseoci, predgrađa, kvartovi, izolovane kuće (katuni) i farme
 - **Koje mjesto bira kad ih ima više:** veće ili najbliže autu
 - **Koliko unaprijed hvata mjesto:** od 100 m do 10 km, a za zaseoke posebno 300, 500 ili 800 m
 - **Razlika visine:** preskače mjesta koja su previše iznad ili ispod auta, od 20 do 500 m ili bez ograničenja
@@ -82,7 +87,7 @@ Tamno crvena slova i prigušen ekran, da ne zasljepljuje u vožnji.
 Treba ti auto-jedinica sa **Androidom 5.0 ili novijim** i GPS-om. Aplikacija je pravljena za položen ekran.
 
 **Direktno na jedinici**
-1. Otvori [stranicu sa verzijama](https://github.com/northerntribemne/dje-sam/releases/latest) i preuzmi `DjeSam-v1.9.1.apk`.
+1. Otvori [stranicu sa verzijama](https://github.com/northerntribemne/dje-sam/releases/latest) i preuzmi `DjeSam-v1.9.2.apk`.
 2. Otvori preuzeti fajl. Ako jedinica pita, dozvoli instalaciju iz nepoznatih izvora.
 
 **Preko USB-a** (ako jedinica nema internet ili ne otvara GitHub)
@@ -96,7 +101,7 @@ Nova verzija se instalira preko postojeće, a podešavanja i snimci ostaju.
 
 ## Pokrivenost
 
-15 zemalja, oko 375.000 mjesta i 42.000 pumpi:
+15 zemalja, oko 384.000 mjesta i 42.000 pumpi:
 Crna Gora, Srbija, Bosna i Hercegovina, Hrvatska, Slovenija, Sjeverna Makedonija, Kosovo, Albanija,
 Mađarska, Slovačka, Poljska, Njemačka, Norveška, Švedska i Finska.
 
@@ -109,6 +114,8 @@ Bez učitane rute udaljenost je vazdušna, a ne putem.
 - Snimljene vožnje ostaju na jedinici dok ih sam ne podijeliš.
 - Internet se koristi za mapu, kad se slike mape preuzimaju sa OpenStreetMap-a ili OpenTopoMap-a, i za nazive
   mjesta van pokrivenih zemalja, preko Androidovog servisa. To drugo može da se isključi u podešavanjima.
+- Kad ima interneta, aplikacija traži od Androida da GPS čipu preuzme podatke o satelitima, da se signal brže uhvati.
+  Preuzimanje radi sam Android, a koliko pomaže zavisi od jedinice.
 
 ## Izvori i licence
 
